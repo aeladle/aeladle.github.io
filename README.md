@@ -7,7 +7,7 @@ Live at **https://aeladle.github.io/** once published. GitHub builds the site au
 1. Sign in to GitHub as **Ways-4-Drones** and create a new **public** repository named exactly `Ways-4-Drones.github.io`.
 2. On the new repo page, choose **uploading an existing file**, drag in everything inside this folder (including the `_includes`, `_layouts`, `assets`, `files` and `images` folders), and click **Commit changes**.
 3. Go to **Settings → Pages**. Under "Build and deployment", set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**, and save.
-4. After a minute or two, visit https://ways-4-drones.github.io.
+4. After a minute or two, visit [https://ways-4-drones.github.io](https://aeladle.github.io/).
 
 ## Where things live
 
