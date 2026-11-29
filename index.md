@@ -5,7 +5,7 @@ permalink: /
 
 # About Me
 
-I am an Assistant Professor in the Department of Information Technology and Decision Sciences at the [Strome College of Business](https://www.odu.edu/business) at Old Dominion University. I received my Ph.D. in Management Science from the Isenberg School of Management at the University of Massachusetts Amherst, in the [Operations Management concentration](https://www.isenberg.umass.edu/programs/doctoral/concentrations/operations-management), where I had the privilege of being advised by Professor [Ahmed Ghoniem](https://www.isenberg.umass.edu/people/ahmed-ghoniem). I graduated with a B.A. in Economics and Mathematics from Amherst College. During my doctoral studies, I was a Data Science Intern at the U.S. Department of Transportation's Volpe National Transportation Systems Center.
+I am an Assistant Professor in the Department of Information Technology and Decision Sciences at the [Strome College of Business](https://www.odu.edu/business) at Old Dominion University. I received my Ph.D. in Management Science from the Isenberg School of Management at the University of Massachusetts Amherst, where I had the privilege of being advised by Professor [Ahmed Ghoniem](https://www.isenberg.umass.edu/people/ahmed-ghoniem). I graduated with a B.A. in Economics and Mathematics from Amherst College. During my doctoral studies, I was a Data Science Intern at the U.S. Department of Transportation's Volpe National Transportation Systems Center.
 
 # Research Interests
 
