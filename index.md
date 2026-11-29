@@ -18,8 +18,8 @@ A central theme in my logistics research has been last-mile delivery by drone. I
 
 ## Interests
 
-- Last-mile delivery and drone logistics
-- Equity in transportation and logistics
+- Last-mile delivery
+- Transportation equity/access
 - Healthcare operations
 
 </div>
