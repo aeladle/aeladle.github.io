@@ -30,6 +30,21 @@ permalink: /teaching/
 
 </div>
 
+# Working with Students
+
+Since 2021, I have co-advised the Business Analytics Club at the Strome College of Business. In 2023, I advised the club's team to a first-place finish at the [Hampton Roads Datathon](https://www.norfolk.gov/6576/2023-Hampton-Roads-Datathon).
+
+<div class="photo-row">
+  <figure>
+    <img src="/images/opportunity-discovery-2024.jpg" alt="Amro El-Adle with students from Team Wellness Walks holding a finalist check at the 2024 ODU Opportunity Discovery Competition" loading="lazy">
+    <figcaption>With Team Wellness Walks, a finalist at the 2024 ODU Opportunity Discovery Competition. <span class="credit">Photo: Chuck Thomas/ODU</span></figcaption>
+  </figure>
+  <figure>
+    <img src="/images/commencement-2026.jpg" alt="A graduate crossing the stage at Old Dominion University's Spring 2026 undergraduate commencement, with Amro El-Adle on stage" loading="lazy">
+    <figcaption>Spring 2026 undergraduate commencement, Old Dominion University.</figcaption>
+  </figure>
+</div>
+
 # Service
 
 ## University
