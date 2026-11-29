@@ -1,0 +1,13 @@
+# Site settings — edit these and the sidebar in _includes/sidebar.html
+title: Amro M. El-Adle
+description: Assistant Professor of Information Technology and Decision Sciences, Strome College of Business, Old Dominion University
+url: https://ways-4-drones.github.io
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - README.md

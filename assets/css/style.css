@@ -1,0 +1,120 @@
+/* Simple academic theme, modeled on the AcademicPages look */
+:root {
+  --bg: #ffffff;
+  --text: #333333;
+  --muted: #6b6f73;
+  --heading: #222222;
+  --link: #2f6fb3;
+  --link-hover: #1d4f86;
+  --border: #e6e8ea;
+  --avatar-bg: #e9eef4;
+  --avatar-text: #44607e;
+}
+:root[data-theme="dark"] {
+  --bg: #1e2022;
+  --text: #d4d6d8;
+  --muted: #9a9ea3;
+  --heading: #eeeeee;
+  --link: #79b0ec;
+  --link-hover: #a8cdf5;
+  --border: #33373b;
+  --avatar-bg: #2c3238;
+  --avatar-text: #a9c0d8;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; }
+
+/* Top navigation */
+.masthead { border-bottom: 1px solid var(--border); }
+.masthead-inner {
+  max-width: 1100px; margin: 0 auto; padding: 14px 24px;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px;
+}
+.site-name { font-weight: 700; font-size: 1.1rem; color: var(--heading); }
+.nav-links { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.nav-links a { color: var(--muted); font-size: 0.95rem; }
+.nav-links a:hover, .nav-links a.active { color: var(--heading); text-decoration: none; }
+.nav-links a.active { border-bottom: 2px solid var(--muted); padding-bottom: 2px; }
+#theme-toggle {
+  background: none; border: none; cursor: pointer; color: var(--muted);
+  font-size: 0.95rem; padding: 4px;
+}
+#theme-toggle:hover { color: var(--heading); }
+
+/* Two-column page */
+.page {
+  max-width: 1100px; margin: 0 auto; padding: 32px 24px 48px;
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px;
+}
+
+/* Sidebar */
+.sidebar { position: sticky; top: 24px; align-self: start; }
+.avatar { width: 150px; height: 150px; margin-bottom: 14px; }
+.avatar img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border); }
+.avatar-fallback {
+  display: none; width: 150px; height: 150px; border-radius: 50%;
+  background: var(--avatar-bg); color: var(--avatar-text);
+  align-items: center; justify-content: center; font-size: 2.6rem; font-weight: 600; letter-spacing: 1px;
+}
+.author-name { margin: 0 0 4px; font-size: 1.2rem; color: var(--heading); }
+.author-bio { margin: 0 0 14px; color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+.author-links { list-style: none; margin: 0; padding: 0; font-size: 0.9rem; }
+.author-links li { margin: 6px 0; color: var(--text); }
+.author-links i { width: 18px; text-align: center; margin-right: 6px; color: var(--muted); }
+.author-links a { color: var(--text); }
+.author-links a:hover { color: var(--link); }
+
+/* Main content */
+.content { min-width: 0; }
+.content h1 {
+  font-size: 1.55rem; color: var(--heading); margin: 0 0 16px;
+  padding-bottom: 6px; border-bottom: 1px solid var(--border);
+}
+.content h1:not(:first-child) { margin-top: 40px; }
+.content h2 { font-size: 1.15rem; color: var(--heading); margin: 28px 0 10px; }
+.content p { margin: 0 0 14px; }
+.content ul { padding-left: 22px; margin: 0 0 14px; }
+.content li { margin-bottom: 14px; }
+.content li ul { margin: 4px 0 0; }
+.content li li { margin-bottom: 2px; font-size: 0.95rem; }
+.content .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+.content .two-col ul li { margin-bottom: 8px; }
+.content .courses li { margin-bottom: 6px; }
+.muted { color: var(--muted); }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+.cv-frame {
+  width: 100%; height: 85vh; border: 1px solid var(--border); border-radius: 4px;
+}
+
+.footer {
+  max-width: 1100px; margin: 0 auto; padding: 18px 24px 32px;
+  color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border);
+}
+
+/* Phones and small tablets */
+@media (max-width: 800px) {
+  .page { grid-template-columns: 1fr; gap: 24px; padding: 20px 16px 40px; }
+  .masthead-inner { padding: 12px 16px; }
+  .sidebar {
+    position: static; display: grid; grid-template-columns: 96px 1fr; gap: 0 16px; align-items: start;
+    padding-bottom: 20px; border-bottom: 1px solid var(--border);
+  }
+  .avatar, .avatar img, .avatar-fallback { width: 96px; height: 96px; }
+  .avatar-fallback { font-size: 1.7rem; }
+  .avatar { grid-row: span 3; margin: 0; }
+  .author-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 8px; }
+  .content .two-col { grid-template-columns: 1fr; }
+  .footer { padding: 18px 16px 28px; }
+}
