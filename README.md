@@ -1,6 +1,6 @@
 # Amro M. El-Adle — academic website
 
-Live at **https://ways-4-drones.github.io** once published. GitHub builds the site automatically every time you save a change; updates appear within a minute or two.
+Live at **https://aeladle.github.io/** once published. GitHub builds the site automatically every time you save a change; updates appear within a minute or two.
 
 ## Publish it (one time)
 
