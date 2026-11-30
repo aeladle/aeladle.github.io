@@ -7,22 +7,22 @@ permalink: /research/
 # Publications
 
 - **RAFT-A: A Regime-Aware Forecast-to-Allocation Framework for Hospital Resource Planning During Outbreaks**<br>
-  Milton Soto-Ferrari, **Amro M. El-Adle**, and Kuntal Bhattacharyya. ***Transportation Research Part E: Logistics and Transportation Review***, 2026. – [[Paper]](https://doi.org/10.1016/j.tre.2026.105090)
+  Milton Soto-Ferrari, **Amro M. El-Adle**, and Kuntal Bhattacharyya. ***Transportation Research Part E: Logistics and Transportation Review***, 2026. – [[Article]](https://doi.org/10.1016/j.tre.2026.105090)
 
 - **Drone-Based Medication Delivery for Rural, Flood-Prone Coastal Communities**<br>
-  Yin-Hsuen Chen, **Amro M. El-Adle**, Kevin J. O'Brien, Taylor Wentworth, and Heather G. Richter. ***PLOS One***, 20(10): e0333696, 2025. – [[Paper]](https://doi.org/10.1371/journal.pone.0333696)
+  Yin-Hsuen Chen, **Amro M. El-Adle**, Kevin J. O'Brien, Taylor Wentworth, and Heather G. Richter. ***PLOS One***, 20(10): e0333696, 2025. – [[Article]](https://doi.org/10.1371/journal.pone.0333696)
 
 - **Parcel Delivery by Vehicle and Drone in Ordered Customer Neighborhoods**<br>
-  Ahmed Ghoniem, Semih Boz, and **Amro M. El-Adle**. ***Transportation Research Part E: Logistics and Transportation Review***, 2025. – [[Paper]](https://doi.org/10.1016/j.tre.2025.104047)
+  Ahmed Ghoniem, Semih Boz, and **Amro M. El-Adle**. ***Transportation Research Part E: Logistics and Transportation Review***, 2025. – [[Article]](https://doi.org/10.1016/j.tre.2025.104047)
 
 - **The Cost of Carrier Consistency: Last-Mile Delivery by Vehicle and Drone for Subscription-Based Orders**<br>
-  **Amro M. El-Adle**, Ahmed Ghoniem, and Mohamed Haouari. ***Journal of the Operational Research Society***, 2023. – [[Paper]](https://doi.org/10.1080/01605682.2023.2210604)
+  **Amro M. El-Adle**, Ahmed Ghoniem, and Mohamed Haouari. ***Journal of the Operational Research Society***, 2023. – [[Article]](https://doi.org/10.1080/01605682.2023.2210604)
 
 - **A Variable Neighborhood Search for Parcel Delivery by Vehicle with Drone Cycles**<br>
-  **Amro M. El-Adle**, Ahmed Ghoniem, and Mohamed Haouari. ***Computers & Operations Research***, 2023. – [[Paper]](https://doi.org/10.1016/j.cor.2023.106319)
+  **Amro M. El-Adle**, Ahmed Ghoniem, and Mohamed Haouari. ***Computers & Operations Research***, 2023. – [[Article]](https://doi.org/10.1016/j.cor.2023.106319)
 
 - **Parcel Delivery by Vehicle and Drone**<br>
-  **Amro M. El-Adle**, Ahmed Ghoniem, and Mohamed Haouari. ***Journal of the Operational Research Society***, 72(2), 398–416, 2021. – [[Paper]](https://doi.org/10.1080/01605682.2019.1671156)
+  **Amro M. El-Adle**, Ahmed Ghoniem, and Mohamed Haouari. ***Journal of the Operational Research Society***, 72(2), 398–416, 2021. – [[Article]](https://doi.org/10.1080/01605682.2019.1671156)
 
 # Working Papers
 

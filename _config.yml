@@ -1,8 +1,28 @@
 # Site settings — edit these and the sidebar in _includes/sidebar.html
 title: Amro M. El-Adle
-description: Assistant Professor of Information Technology and Decision Sciences, Strome College of Business, Old Dominion University
-url: https://ways-4-drones.github.io
+tagline: Old Dominion University
+description: Amro M. El-Adle is an Assistant Professor of Information Technology and Decision Sciences at Old Dominion University's Strome College of Business, working on AI, optimization, and drone delivery logistics.
+url: https://aeladle.github.io
 baseurl: ""
+
+# Used by Google to recognize you as a person with these profiles
+author:
+  name: Amro M. El-Adle
+social:
+  name: Amro M. El-Adle
+  links:
+    - https://scholar.google.com/citations?user=5-qHBDcAAAAJ
+    - https://orcid.org/0000-0002-8492-5267
+    - https://www.linkedin.com/in/amel-adle/
+
+# Google Search Console verification: paste the code Google gives you after "google:"
+# and remove the # at the start of the next two lines
+# webmaster_verifications:
+#   google: PASTE-CODE-HERE
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 markdown: kramdown
 kramdown:

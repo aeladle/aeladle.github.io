@@ -1,13 +1,13 @@
 # Amro M. El-Adle — academic website
 
-Live at **https://aeladle.github.io/** once published. GitHub builds the site automatically every time you save a change; updates appear within a minute or two.
+Live at **https://aeladle.github.io** once published. GitHub builds the site automatically every time you save a change; updates appear within a minute or two.
 
 ## Publish it (one time)
 
-1. Sign in to GitHub as **Ways-4-Drones** and create a new **public** repository named exactly `Ways-4-Drones.github.io`.
+1. Sign in to GitHub as **aeladle** and create a new **public** repository named exactly `aeladle.github.io`.
 2. On the new repo page, choose **uploading an existing file**, drag in everything inside this folder (including the `_includes`, `_layouts`, `assets`, `files` and `images` folders), and click **Commit changes**.
 3. Go to **Settings → Pages**. Under "Build and deployment", set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**, and save.
-4. After a minute or two, visit [https://ways-4-drones.github.io](https://aeladle.github.io/).
+4. After a minute or two, visit https://aeladle.github.io.
 
 ## Where things live
 
@@ -45,4 +45,4 @@ You can edit any of these directly on github.com: open the file, click the penci
 
 **Your email is spam-protected.** The address never appears whole in the page's code; it is pieced together in the visitor's browser only when they click "Email". To change it, edit the `data-u` and `data-d` values in `_includes/sidebar.html` — they are the name and domain written backwards (e.g., `aeladle` → `eldalea`, `odu.edu` → `ude.udo`).
 
-**Update the CV.** Upload a new PDF to the `files` folder with the same name, `El-Adle_CV.pdf`, replacing the old one.
+**Search engines.** `_config.yml` turns on two built-in GitHub Pages add-ons: `jekyll-seo-tag` (page titles, descriptions and Google profile data) and `jekyll-sitemap` (a list of your pages at /sitemap.xml for Google). To change how you appear in search results, edit `description` in `_config.yml`.

@@ -1,6 +1,8 @@
 ---
 layout: default
 permalink: /
+seo:
+  type: Person
 ---
 
 # About
