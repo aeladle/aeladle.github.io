@@ -17,8 +17,8 @@ social:
 
 # Google Search Console verification: paste the code Google gives you after "google:"
 # and remove the # at the start of the next two lines
-# webmaster_verifications:
-#   google: PASTE-CODE-HERE
+webmaster_verifications:
+  google: google705f844de565f8d4.html
 
 plugins:
   - jekyll-seo-tag
