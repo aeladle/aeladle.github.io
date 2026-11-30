@@ -15,10 +15,7 @@ social:
     - https://orcid.org/0000-0002-8492-5267
     - https://www.linkedin.com/in/amel-adle/
 
-# Google Search Console verification: paste the code Google gives you after "google:"
-# and remove the # at the start of the next two lines
-webmaster_verifications:
-  google: google705f844de565f8d4.html
+# Google Search Console ownership is verified by the google705f844de565f8d4.html file in the main folder. Keep that file.
 
 plugins:
   - jekyll-seo-tag
