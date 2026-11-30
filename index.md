@@ -18,10 +18,10 @@ A central theme in my logistics research has been last-mile delivery by drone. I
 
 ## Interests
 
-- Last-mile delivery
-- Transportation equity/access
-- Healthcare operations
-- Optimization enhanced by machine learning
+- Automation/Robotics in Logistics
+- Equitable Transportation Access
+- Optimization Enhanced by Machine Learning
+- Healthcare Operations
 
 </div>
 <div markdown="1">
